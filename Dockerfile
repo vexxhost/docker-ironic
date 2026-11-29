@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: © 2025 VEXXHOST, Inc.
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-FROM ghcr.io/vexxhost/openstack-venv-builder:2025.2@sha256:281120142a9aa6f56b8d40b082fbcaeabfb8b59613b0b2bc70622ae652a4514c AS build
+FROM ghcr.io/vexxhost/openstack-venv-builder:2025.2@sha256:a12c2d51061e403d058df3cf2d5ce48e757740f7dfd590de7eeefdfdb3439ecf AS build
 ARG IRONIC_VERSION=32.1.0+a8e.8.2
 # vexxhost/requirements pins upstream sushy, which packages.vexxhost.com does
 # not serve. Install the VEXXHOST builds of sushy that this release ships.
