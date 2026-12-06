@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Atmosphere-Rebuild-Time: 2024-06-25T22:49:25Z
 
-FROM ghcr.io/vexxhost/openstack-venv-builder:2024.1@sha256:17913e4ad21ac4340e804237fe3641849795c2ce09111ea0f8bb8db41349645d AS build
+FROM ghcr.io/vexxhost/openstack-venv-builder:2024.1@sha256:e83b0a4b85c74a4b93bddc49557dc7c12f93027eb670087d20c86de8d84727d2 AS build
 ARG IRONIC_VERSION=24.1.5+a8e.35.2
 # vexxhost/requirements pins upstream sushy, which packages.vexxhost.com does
 # not serve. Install the VEXXHOST build of sushy that this release ships.
