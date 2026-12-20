@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Atmosphere-Rebuild-Time: 2024-06-25T22:49:25Z
 
-FROM ghcr.io/vexxhost/openstack-venv-builder:2023.2@sha256:a848d4fb046178b01d103c1df8747e70d080f6f03f5b8f3125db8987288ccf44 AS build
+FROM ghcr.io/vexxhost/openstack-venv-builder:2023.2@sha256:73fdfd33489d132ea29a2ee157dec8bff9aaa57444c236943d4d8b0e49f03669 AS build
 # vexxhost/requirements pins upstream sushy, which packages.vexxhost.com does
 # not serve, and there is no VEXXHOST build of sushy 4.x. Install the upstream
 # wheel from PyPI, pinned by hash.
@@ -15,7 +15,7 @@ uv pip install \
         "sushy @ https://files.pythonhosted.org/packages/5a/a1/70364e770217d0adedb134a17da9051958d2fa55feb5ba5b4b14dd6030c9/sushy-4.5.2-py3-none-any.whl#sha256=14b4838d379a272e12bea20c81d87416fedfc2691ecd1eaa63392adb0b55a713"
 EOF
 
-FROM ghcr.io/vexxhost/python-base:2023.2@sha256:46eb7fd77c0c2149292c9301a5aa45ee12c174ac5a7e4220f3c44061c252c752
+FROM ghcr.io/vexxhost/python-base:2023.2@sha256:014d310fdca0259a17ffa63f1796f47c355d6b3227510f3a512eee040495d8af
 RUN \
     groupadd -g 42424 ironic && \
     useradd -u 42424 -g 42424 -M -d /var/lib/ironic -s /usr/sbin/nologin -c "Ironic User" ironic && \
