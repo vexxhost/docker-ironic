@@ -15,7 +15,7 @@ uv pip install \
         "sushy @ https://files.pythonhosted.org/packages/5f/f5/c7f9b3baa114d17811205333531f637162265b45c2021fa05190c8aeb42e/sushy-4.4.3-py3-none-any.whl#sha256=b79f24cc21b02365e64d1c0370f149916be4d53d634c6634abea73b9b6ed24b0"
 EOF
 
-FROM ghcr.io/vexxhost/python-base:2023.1@sha256:f0289f3990fe4517377ea9b6c1dc7cc4bff6fe1408e891ae9ca001e88b29fca9
+FROM ghcr.io/vexxhost/python-base:2023.1@sha256:15c5f0777112a0ce27298f011f34f0d7a70791e46c14a0c6aa5733903a7b8a20
 RUN \
     groupadd -g 42424 ironic && \
     useradd -u 42424 -g 42424 -M -d /var/lib/ironic -s /usr/sbin/nologin -c "Ironic User" ironic && \
