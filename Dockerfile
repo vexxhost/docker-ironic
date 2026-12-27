@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Atmosphere-Rebuild-Time: 2024-06-25T22:49:25Z
 
-FROM ghcr.io/vexxhost/openstack-venv-builder:2024.1@sha256:fa4b9dd0b5a3e2f0add3a1078e7b000259e70d6134710fe0c3d3db6b2be94f91 AS build
+FROM ghcr.io/vexxhost/openstack-venv-builder:2024.1@sha256:eebb8febe7acfec6a23b5b4700b44e83f30ea01a0cc02d357fa8522cb5644e4f AS build
 ARG IRONIC_VERSION=24.1.5+a8e.35.2
 # vexxhost/requirements pins upstream sushy, which packages.vexxhost.com does
 # not serve. Install the VEXXHOST build of sushy that this release ships.
@@ -15,7 +15,7 @@ uv pip install \
         sushy==5.0.1+a8e.1.0
 EOF
 
-FROM ghcr.io/vexxhost/python-base:2024.1@sha256:e8325a11a5f7987c0705a906108b98204b4f7fefaef837edec97bf0e4dc4c8a1
+FROM ghcr.io/vexxhost/python-base:2024.1@sha256:6a992c8a0f9b0df1d4db5695f9f93def9223a7fed5c61c178cc5079d96b45cef
 RUN \
     groupadd -g 42424 ironic && \
     useradd -u 42424 -g 42424 -M -d /var/lib/ironic -s /usr/sbin/nologin -c "Ironic User" ironic && \
