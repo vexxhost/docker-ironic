@@ -15,7 +15,7 @@ uv pip install \
         sushy-oem-idrac==5.0.0+a8e.5.1
 EOF
 
-FROM ghcr.io/vexxhost/python-base:2025.1@sha256:416c872f7235ca048015519f73503c66a83ed54b94954e8abeb67e419c9bbff4
+FROM ghcr.io/vexxhost/python-base:2025.1@sha256:178dbeaacb01fbd4276a001e69a50da9ac06316f9ed1a6f5a6bab86319ca8993
 RUN \
     groupadd -g 42424 ironic && \
     useradd -u 42424 -g 42424 -M -d /var/lib/ironic -s /usr/sbin/nologin -c "Ironic User" ironic && \
