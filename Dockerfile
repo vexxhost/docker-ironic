@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Atmosphere-Rebuild-Time: 2024-06-25T22:49:25Z
 
-FROM ghcr.io/vexxhost/openstack-venv-builder:zed@sha256:f19d8171448c97068fe1b2f85e9049f9850bcb083034ae64b2e2c385fc5c6ffc AS build
+FROM ghcr.io/vexxhost/openstack-venv-builder:zed@sha256:d36ec28d1a02f6cd7f949ab5ac0c672e9181b04549b6990252dc89fcd1683964 AS build
 # vexxhost/requirements pins upstream sushy, which packages.vexxhost.com does
 # not serve, and there is no VEXXHOST build of sushy 4.x. Install the upstream
 # wheel from PyPI, pinned by hash.
